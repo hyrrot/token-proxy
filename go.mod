@@ -4,7 +4,7 @@ go 1.25.4
 
 require (
 	cloud.google.com/go/secretmanager v1.20.0
-	golang.org/x/sync v0.21.0
+	golang.org/x/sync v0.22.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
